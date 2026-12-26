@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | CommunityConnect</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .admin-header {
+            padding: 35px 7%;
+            background: #e8f5ef;
+        }
+
+        .admin-container {
+            max-width: 1150px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .admin-stat {
+            background: #e8f5ef;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+
+        .admin-stat h2 {
+            font-size: 35px;
+            color: #087b55;
+        }
+
+        .feedback-card {
+            background: white;
+            padding: 22px;
+            margin: 18px 0;
+            border: 1px solid #e1e8e3;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+        }
+
+        .feedback-card h3 {
+            color: #087b55;
+            margin-bottom: 12px;
+        }
+
+        .feedback-card p {
+            margin: 8px 0;
+            line-height: 1.6;
+            overflow-wrap: anywhere;
+        }
+
+        .admin-message {
+            margin: 20px 0;
+        }
+
+        .admin-button {
+            padding: 12px 20px;
+            background: #087b55;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Community<span>Connect.</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#awareness">Awareness</a>
+        </nav>
+
+    </header>
+
+
+    <section class="admin-header">
+
+        <h1>Admin Dashboard</h1>
+
+        <p>
+            Manage and review community feedback submissions.
+        </p>
+
+    </section>
+
+
+    <main class="admin-container">
+
+        <div class="admin-stat">
+
+            <p>Total Feedback Submissions</p>
+
+            <h2 id="totalFeedback">0</h2>
+
+        </div>
+
+
+       <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+
+    <button class="admin-button" id="refreshFeedback">
+        Refresh Feedback
+    </button>
+
+    <button class="admin-button" id="downloadCSV">
+        Download Feedback CSV
+    </button>
+
+</div>
+        <div id="adminMessage" class="admin-message"
+             aria-live="polite">
+            Loading feedback...
+        </div>
+
+        <div id="feedbackList"></div>
+
+    </main>
+
+
+    <footer>
+
+        <h2>CommunityConnect.</h2>
+
+        <p>Independent student educational project.</p>
+
+        <p>© 2026 Community Awareness Portal</p>
+
+    </footer>
+
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
